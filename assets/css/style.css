@@ -851,3 +851,9 @@ table th, table td { border: 1px solid var(--color-border); padding: 0.5rem 0.7r
 .pap-banner figcaption { font-size: 0.78rem; font-style: italic; margin-top: 0.4rem; }
 .figure-float-right.figure-compact { width: 440px; max-width: 48%; }
 .figure-float-right.figure-compact figcaption { font-size: 0.75rem; line-height: 1.35; }
+
+/* Picture an Astronomer figures: equal heights, widths proportional to aspect ratio */
+.pap-gallery { display: flex; gap: 0.8rem; align-items: flex-start; margin: 1.4rem 0 2rem; }
+.pap-gallery figure { min-width: 0; margin: 0; }
+.pap-gallery img { width: 100%; height: auto; display: block; border: 2px solid #999; border-radius: 4px; filter: none; }
+@media (max-width: 700px) { .pap-gallery { flex-wrap: wrap; } .pap-gallery figure { flex: 1 1 45% !important; } }
