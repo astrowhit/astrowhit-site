@@ -847,7 +847,7 @@ table th, table td { border: 1px solid var(--color-border); padding: 0.5rem 0.7r
 
 /* Nature Astronomy news post */
 .pap-banner { margin: 0 0 1.4rem; }
-.pap-banner img { display: block; width: 100%; height: auto; border: 2px solid #999; border-radius: 4px; }
+.pap-banner img { display: block; width: 100%; height: auto; box-sizing: border-box; padding: 8px; background: #fff; border: 2px solid #999; border-radius: 4px; }
 .pap-banner figcaption { font-size: 0.78rem; font-style: italic; margin-top: 0.4rem; }
 .figure-float-right.figure-compact { width: 440px; max-width: 48%; }
 .figure-float-right.figure-compact figcaption { font-size: 0.75rem; line-height: 1.35; }
