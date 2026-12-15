@@ -823,3 +823,12 @@ table th, table td { border: 1px solid var(--color-border); padding: 0.5rem 0.7r
   .feature-gallery .tall, .feature-gallery .featured { grid-column: auto; grid-row: auto; aspect-ratio: 1 / 1; }
   .feature-gallery .featured { grid-column: 1 / -1; grid-row: 1; }
 }
+
+/* Picture an Astronomer illustration gallery (outreach.html) */
+.gallery-4col { grid-template-columns: repeat(4, 1fr); }
+.pap-gallery { align-items: start; }
+.pap-gallery figure { margin: 0; }
+.pap-gallery img { height: auto; object-fit: contain; filter: none; display: block; }
+.pap-gallery figcaption { font-size: 0.75rem; font-style: italic; line-height: 1.35; }
+.pap-credit { font-size: 0.85rem; margin-top: -1rem; }
+@media (max-width: 900px) { .gallery-4col { grid-template-columns: repeat(2, 1fr); } }
